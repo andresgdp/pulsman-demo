@@ -4,6 +4,10 @@ Propuesta visual navegable para presentar a Pulsman. **Es una demo local: no pro
 
 ## Cómo abrirla
 
+**En línea:** https://andresgdp.github.io/pulsman-demo/ (GitHub Pages; las páginas llevan `noindex` para no competir con pulsman.co en buscadores).
+
+**En local:**
+
 ```bash
 python servir.py
 # abre http://127.0.0.1:5173
