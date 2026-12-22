@@ -52,13 +52,13 @@ const hero = meta.image
         <img src="${img(meta.image, 1600)}" srcset="${img(meta.image, 900)} 900w, ${img(meta.image, 1600)} 1600w" sizes="100vw" alt="" fetchpriority="high">
       </picture>
       <div class="wrap col-hero__grid">
-        <div><h1 class="display d-xl"><span class="line reveal-line" style="display:block;overflow:hidden"><span style="display:inline-block">${esc(meta.title)}</span></span></h1></div>
+        <div class="col-hero__t"><h1 class="display d-xl" style="--chars:${Math.max(...meta.title.split(/\s+/).map((w) => w.length))}"><span class="line reveal-line" style="display:block;overflow:hidden"><span style="display:inline-block">${esc(meta.title)}</span></span></h1></div>
         <p class="lead fade-up"><span class="num" style="color:var(--ink)"><span data-n>${items.length}</span> piezas.</span> ${esc(meta.lead)}</p>
       </div>
     </section>`
   : `<section class="col-hero velvet">
       <div class="wrap col-hero__grid">
-        <div><h1 class="display d-xl"><span class="line reveal-line" style="display:block;overflow:hidden"><span style="display:inline-block">${esc(meta.title)}</span></span></h1></div>
+        <div class="col-hero__t"><h1 class="display d-xl" style="--chars:${Math.max(...meta.title.split(/\s+/).map((w) => w.length))}"><span class="line reveal-line" style="display:block;overflow:hidden"><span style="display:inline-block">${esc(meta.title)}</span></span></h1></div>
         <p class="lead fade-up"><span class="num" style="color:var(--ink)"><span data-n>${items.length}</span> piezas.</span> ${esc(meta.lead)}</p>
       </div>
     </section>`;

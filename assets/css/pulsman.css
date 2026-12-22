@@ -757,7 +757,7 @@ dialog[open] .sheet { animation: sheetIn .5s var(--ease); }
 
 .proof { overflow: hidden; }
 .proof__title { margin: 0 0 var(--block-gap); font-size: min(6.6vw, 6.6rem); line-height: .95; }
-@media (max-width: 700px) { .proof__title { font-size: 8.2vw; } }
+@media (max-width: 700px) { .proof__title { font-size: 7.4vw; } }
 .proof__title .reveal-line { display: block; overflow: hidden; padding-bottom: .06em; }
 .proof__title .reveal-line > span { display: inline-block; }
 .proof__title em { font-style: normal; color: var(--oro-ink); }
@@ -799,6 +799,10 @@ dialog[open] .sheet { animation: sheetIn .5s var(--ease); }
   .d-xl { font-size: 2.6rem; }
   .d-l { font-size: 2rem; }
 }
+
+/* Títulos de colección: la palabra más larga siempre cabe en su columna */
+.col-hero__t { container-type: inline-size; }
+.col-hero__t h1 { font-size: min(clamp(2.4rem, 9.5vw, 8.6rem), calc(100cqi / (var(--chars, 8) * .98))); }
 
 /* ---------- 24. Transición de vitrina (View Transitions) ---------- */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
